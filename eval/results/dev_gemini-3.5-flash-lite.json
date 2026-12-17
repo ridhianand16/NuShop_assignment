@@ -1,0 +1,536 @@
+[
+ {
+  "query": "navy shirt in L under 1500",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Navy",
+   "size": "L",
+   "max_price": 1500
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Navy",
+   "size": "L",
+   "max_price": 1500
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.08
+ },
+ {
+  "query": "cheapest formal trousers in 32",
+  "error": "LLM provider returned 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}"
+ },
+ {
+  "query": "something for a wedding, not too flashy",
+  "expected": {
+   "route": "product",
+   "occasion": "wedding",
+   "exclude": {
+    "embellishment": "sequin"
+   }
+  },
+  "got": {
+   "route": "product",
+   "occasion": "wedding",
+   "exclude": {
+    "embellishment": "sequin"
+   }
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 18,
+  "n_got": 18,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.92
+ },
+ {
+  "query": "cotton kurta size L",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "material": "cotton",
+   "size": "L"
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "size": "L",
+   "material": "cotton"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 11,
+  "n_got": 11,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.34
+ },
+ {
+  "query": "white shirt but not the expensive ones",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "White",
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "White",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 23,
+  "n_got": 23,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.41
+ },
+ {
+  "query": "is this available in XL",
+  "expected": {
+   "route": "product",
+   "size": "XL"
+  },
+  "got": {
+   "route": "product",
+   "size": "XL"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 45,
+  "n_got": 45,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.39
+ },
+ {
+  "query": "cheapest trousers",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 115,
+  "n_got": 115,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.16
+ },
+ {
+  "query": "show me linen shirts",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "material": "linen"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "material": "linen"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 28,
+  "n_got": 28,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.5
+ },
+ {
+  "query": "maroon kurta under 1400",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Maroon",
+   "max_price": 1400
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Maroon",
+   "max_price": 1400
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 10,
+  "n_got": 10,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.22
+ },
+ {
+  "query": "black dress size M in stock",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Black",
+   "size": "M"
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Black",
+   "size": "M"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 3,
+  "n_got": 3,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.56
+ },
+ {
+  "query": "trousers waist 34 inseam 32",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "waist": 34,
+   "inseam": 32
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "waist": 34,
+   "inseam": 32
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 11,
+  "n_got": 11,
+  "violations": [],
+  "missed": [],
+  "latency_s": 5.14
+ },
+ {
+  "query": "formal shirt under 1000 in stock",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "occasion": "formal",
+   "max_price": 1000
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 1000,
+   "occasion": "formal"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 9,
+  "n_got": 9,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.96
+ },
+ {
+  "query": "500ml doodh chahiye",
+  "expected": {
+   "route": "other"
+  },
+  "got": {
+   "route": "other"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.73
+ },
+ {
+  "query": "sequin dress under 3000",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "embellishment": "sequin",
+   "max_price": 3000
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "max_price": 3000,
+   "embellishment": "sequin"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 8,
+  "n_got": 8,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.73
+ },
+ {
+  "query": "half sleeve cotton shirt L",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "sleeve": "half",
+   "material": "cotton",
+   "size": "L"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "size": "L",
+   "material": "cotton",
+   "sleeve": "half"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 10,
+  "n_got": 10,
+  "violations": [],
+  "missed": [],
+  "latency_s": 10.1
+ },
+ {
+  "query": "kurta but not embroidered",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "exclude": {
+    "work": "embroidered"
+   }
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "exclude": {
+    "work": "embroidered"
+   }
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 53,
+  "n_got": 53,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.02
+ },
+ {
+  "query": "how long do I have to return something",
+  "expected": {
+   "route": "help",
+   "cite": [
+    "HC-014"
+   ]
+  },
+  "got": {
+   "route": "help"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 12.38,
+  "cited": [
+   "HC-014"
+  ],
+  "help_answer": "Returns are accepted within 10 days of delivery. The item must be unworn, unwashed and have its tags attached.",
+  "cited_sections": [
+   "HC-014#returning-for-a-refund"
+  ],
+  "help_ok": true
+ },
+ {
+  "query": "do you exchange sizes",
+  "expected": {
+   "route": "help",
+   "cite": [
+    "HC-014"
+   ]
+  },
+  "got": {
+   "route": "help"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 15.64,
+  "cited": [
+   "HC-014"
+  ],
+  "help_answer": "If the size doesn't fit, you can exchange it for another size within 7 days of delivery, as long as the original tags are still attached. Pickup is free.",
+  "cited_sections": [
+   "HC-014#exchanging-for-a-different-size"
+  ],
+  "help_ok": true
+ },
+ {
+  "query": "is delivery free",
+  "expected": {
+   "route": "help",
+   "cite": [
+    "HC-001"
+   ]
+  },
+  "got": {
+   "route": "help"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 10.97,
+  "cited": [
+   "HC-001"
+  ],
+  "help_answer": "Delivery is free on orders of Rs 999 and above. Below that, a flat Rs 59 applies.",
+  "cited_sections": [
+   "HC-001#when-delivery-is-free"
+  ],
+  "help_ok": true
+ },
+ {
+  "query": "when will my order arrive",
+  "expected": {
+   "route": "help",
+   "cite": [
+    "HC-002"
+   ]
+  },
+  "got": {
+   "route": "help"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 10.98,
+  "cited": [
+   "HC-002"
+  ],
+  "help_answer": "Metros take 2-4 working days, and the rest of India takes 4-7 working days. Dispatch happens within 24 hours of order confirmation on working days.",
+  "cited_sections": [
+   "HC-002#standard-delivery"
+  ],
+  "help_ok": true
+ },
+ {
+  "query": "can I pay cash on delivery",
+  "expected": {
+   "route": "help",
+   "cite": [
+    "HC-006",
+    "HC-008"
+   ]
+  },
+  "got": {
+   "route": "help"
+  },
+  "parse_ok": true,
+  "skus_ok": false,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.15,
+  "cited": [],
+  "help_answer": null,
+  "cited_sections": [],
+  "help_ok": false
+ },
+ {
+  "query": "do you ship to Nepal",
+  "expected": {
+   "route": "help",
+   "cite": []
+  },
+  "got": {
+   "route": "help"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 14.59,
+  "cited": [],
+  "help_answer": null,
+  "cited_sections": [],
+  "help_ok": true
+ },
+ {
+  "query": "where is my order",
+  "expected": {
+   "route": "help",
+   "cite": []
+  },
+  "got": {
+   "route": "help"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 5.91,
+  "cited": [],
+  "help_answer": null,
+  "cited_sections": [],
+  "help_ok": true
+ },
+ {
+  "query": "the delivery person was rude",
+  "expected": {
+   "route": "other"
+  },
+  "got": {
+   "route": "help"
+  },
+  "parse_ok": false,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.96
+ },
+ {
+  "query": "hi",
+  "expected": {
+   "route": "other"
+  },
+  "got": {
+   "route": "other"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.09
+ }
+]

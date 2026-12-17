@@ -1,0 +1,573 @@
+[
+ {
+  "query": "lowest price maroon kurta XL size not embroidered festive",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Maroon",
+   "occasion": "festive",
+   "size": "XL",
+   "sort": "price_asc",
+   "exclude": {
+    "work": "embroidered"
+   }
+  }
+ },
+ {
+  "query": "shirt size L",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "size": "L"
+  }
+ },
+ {
+  "query": "navy poplin shirts less than 1200 rs in S",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Navy",
+   "material": "poplin",
+   "size": "S",
+   "max_price": 1200
+  }
+ },
+ {
+  "query": "cheapest blush dress",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Blush",
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "shirt under 1800 size XL",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "size": "XL",
+   "max_price": 1800
+  }
+ },
+ {
+  "query": "navy trousers",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Navy"
+  }
+ },
+ {
+  "query": "charcoal pants in 34",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Charcoal",
+   "waist": 34
+  }
+ },
+ {
+  "query": "rust georgette dress",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "material": "georgette"
+  }
+ },
+ {
+  "query": "lowest price olive shirts formal XL size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Olive",
+   "occasion": "formal",
+   "size": "XL",
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "polyester trousers under 1400",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "material": "polyester",
+   "max_price": 1400
+  }
+ },
+ {
+  "query": "linen shirts smart casual",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "material": "linen",
+   "occasion": "smart casual"
+  }
+ },
+ {
+  "query": "lowest price maroon shirts",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Maroon",
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "rust dress for daily wear in L no sequins",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "occasion": "daily",
+   "size": "L",
+   "exclude": {
+    "embellishment": "sequin"
+   }
+  }
+ },
+ {
+  "query": "beige shirts",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige"
+  }
+ },
+ {
+  "query": "trousers waist 30",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "waist": 30
+  }
+ },
+ {
+  "query": "cotton shirt casual XL size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "material": "cotton",
+   "occasion": "casual",
+   "size": "XL"
+  }
+ },
+ {
+  "query": "olive trousers under 2200 casual",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Olive",
+   "occasion": "casual",
+   "max_price": 2200
+  }
+ },
+ {
+  "query": "half sleeve shirt smart casual max 1200",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "sleeve": "half",
+   "occasion": "smart casual",
+   "max_price": 1200
+  }
+ },
+ {
+  "query": "puff sleeve dress max 1300 for a wedding",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "sleeve": "puff",
+   "occasion": "wedding",
+   "max_price": 1300
+  }
+ },
+ {
+  "query": "navy dresses S size",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Navy",
+   "size": "S"
+  }
+ },
+ {
+  "query": "off white cotton kurta within 300",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Off White",
+   "material": "cotton",
+   "max_price": 300
+  }
+ },
+ {
+  "query": "lowest price olive poplin shirts within 1500 XL size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Olive",
+   "material": "poplin",
+   "size": "XL",
+   "max_price": 1500,
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "rust chiffon dresses no sequins within 2500",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "material": "chiffon",
+   "max_price": 2500,
+   "exclude": {
+    "embellishment": "sequin"
+   }
+  }
+ },
+ {
+  "query": "dress XS size",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "size": "XS"
+  }
+ },
+ {
+  "query": "cotton kurtas in S for office",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "material": "cotton",
+   "occasion": "office",
+   "size": "S"
+  }
+ },
+ {
+  "query": "lowest price shirts less than 1500 rs",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 1500,
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "kurtas S size festive",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "occasion": "festive",
+   "size": "S"
+  }
+ },
+ {
+  "query": "rust dress size XS under 2700",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "size": "XS",
+   "max_price": 2700
+  }
+ },
+ {
+  "query": "shirt XL size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "size": "XL"
+  }
+ },
+ {
+  "query": "beige shirt in M smart casual",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "occasion": "smart casual",
+   "size": "M"
+  }
+ },
+ {
+  "query": "trousers 32 waist within 1800",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "waist": 32,
+   "max_price": 1800
+  }
+ },
+ {
+  "query": "cotton kurta not embroidered",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "material": "cotton",
+   "exclude": {
+    "work": "embroidered"
+   }
+  }
+ },
+ {
+  "query": "teal kurta",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Teal"
+  }
+ },
+ {
+  "query": "blush dresses within 4200",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Blush",
+   "max_price": 4200
+  }
+ },
+ {
+  "query": "black poplin shirts max 900",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Black",
+   "material": "poplin",
+   "max_price": 900
+  }
+ },
+ {
+  "query": "beige shirt in XL",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "size": "XL"
+  }
+ },
+ {
+  "query": "ivory dress",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Ivory"
+  }
+ },
+ {
+  "query": "black polyester pants",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Black",
+   "material": "polyester"
+  }
+ },
+ {
+  "query": "mustard chanderi kurtas",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Mustard",
+   "material": "chanderi"
+  }
+ },
+ {
+  "query": "rust puff sleeve dresses for a wedding S size",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "sleeve": "puff",
+   "occasion": "wedding",
+   "size": "S"
+  }
+ },
+ {
+  "query": "pants smart casual",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "occasion": "smart casual"
+  }
+ },
+ {
+  "query": "cheapest shirt within 1500",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 1500,
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "beige shirts size L under 1000",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "size": "L",
+   "max_price": 1000
+  }
+ },
+ {
+  "query": "polyester trousers",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "material": "polyester"
+  }
+ },
+ {
+  "query": "maroon half sleeve shirt",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Maroon",
+   "sleeve": "half"
+  }
+ },
+ {
+  "query": "maroon shirts size XXL under 1900",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Maroon",
+   "size": "XXL",
+   "max_price": 1900
+  }
+ },
+ {
+  "query": "shirts in S",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "size": "S"
+  }
+ },
+ {
+  "query": "shirt below ₹2200",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 2200
+  }
+ },
+ {
+  "query": "kurta",
+  "expected": {
+   "route": "product",
+   "category": "kurta"
+  }
+ },
+ {
+  "query": "lowest price off white rayon kurta below ₹900 XL size",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Off White",
+   "material": "rayon",
+   "size": "XL",
+   "max_price": 900,
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "lowest price ivory sleeveless dresses size XS",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Ivory",
+   "sleeve": "sleeveless",
+   "size": "XS",
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "beige cotton shirts",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "material": "cotton"
+  }
+ },
+ {
+  "query": "chiffon dresses less than 2900 rs",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "material": "chiffon",
+   "max_price": 2900
+  }
+ },
+ {
+  "query": "emerald dresses max 4000",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Emerald",
+   "max_price": 4000
+  }
+ },
+ {
+  "query": "full sleeve dresses in S max 1500",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "sleeve": "full",
+   "size": "S",
+   "max_price": 1500
+  }
+ },
+ {
+  "query": "white shirt S size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "White",
+   "size": "S"
+  }
+ },
+ {
+  "query": "sky blue shirts in M",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Sky Blue",
+   "size": "M"
+  }
+ },
+ {
+  "query": "cheapest satin dresses max 1100",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "material": "satin",
+   "max_price": 1100,
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "cheapest black poplin shirts in XXL",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Black",
+   "material": "poplin",
+   "size": "XXL",
+   "sort": "price_asc"
+  }
+ },
+ {
+  "query": "cotton kurta XXL size less than 1400 rs",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "material": "cotton",
+   "size": "XXL",
+   "max_price": 1400
+  }
+ }
+]

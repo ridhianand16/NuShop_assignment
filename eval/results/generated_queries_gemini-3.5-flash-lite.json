@@ -1,0 +1,1368 @@
+[
+ {
+  "query": "lowest price maroon kurta XL size not embroidered festive",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Maroon",
+   "occasion": "festive",
+   "size": "XL",
+   "sort": "price_asc",
+   "exclude": {
+    "work": "embroidered"
+   }
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Maroon",
+   "size": "XL",
+   "occasion": "festive",
+   "exclude": {
+    "work": "embroidered"
+   },
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 2,
+  "n_got": 2,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.72
+ },
+ {
+  "query": "shirt size L",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "size": "L"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "size": "L"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 36,
+  "n_got": 36,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.66
+ },
+ {
+  "query": "navy poplin shirts less than 1200 rs in S",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Navy",
+   "material": "poplin",
+   "size": "S",
+   "max_price": 1200
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Navy",
+   "size": "S",
+   "max_price": 1200,
+   "material": "poplin"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 1,
+  "n_got": 1,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.92
+ },
+ {
+  "query": "cheapest blush dress",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Blush",
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Blush",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 21,
+  "n_got": 21,
+  "violations": [],
+  "missed": [],
+  "latency_s": 10.51
+ },
+ {
+  "query": "shirt under 1800 size XL",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "size": "XL",
+   "max_price": 1800
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "size": "XL",
+   "max_price": 1800
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 22,
+  "n_got": 22,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.34
+ },
+ {
+  "query": "navy trousers",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Navy"
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Navy"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 23,
+  "n_got": 23,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.7
+ },
+ {
+  "query": "charcoal pants in 34",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Charcoal",
+   "waist": 34
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Charcoal",
+   "waist": 34
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 4,
+  "n_got": 4,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.03
+ },
+ {
+  "query": "rust georgette dress",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "material": "georgette"
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "material": "georgette"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 2,
+  "n_got": 2,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.66
+ },
+ {
+  "query": "lowest price olive shirts formal XL size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Olive",
+   "occasion": "formal",
+   "size": "XL",
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Olive",
+   "size": "XL",
+   "occasion": "formal",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 3,
+  "n_got": 3,
+  "violations": [],
+  "missed": [],
+  "latency_s": 10.32
+ },
+ {
+  "query": "polyester trousers under 1400",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "material": "polyester",
+   "max_price": 1400
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "max_price": 1400,
+   "material": "polyester"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 3,
+  "n_got": 3,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.23
+ },
+ {
+  "query": "linen shirts smart casual",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "material": "linen",
+   "occasion": "smart casual"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "material": "linen",
+   "occasion": "smart casual"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 15,
+  "n_got": 15,
+  "violations": [],
+  "missed": [],
+  "latency_s": 10.24
+ },
+ {
+  "query": "lowest price maroon shirts",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Maroon",
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Maroon",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 23,
+  "n_got": 23,
+  "violations": [],
+  "missed": [],
+  "latency_s": 12.58
+ },
+ {
+  "query": "rust dress for daily wear in L no sequins",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "occasion": "daily",
+   "size": "L",
+   "exclude": {
+    "embellishment": "sequin"
+   }
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "size": "L",
+   "occasion": "daily",
+   "exclude": {
+    "embellishment": "sequin"
+   }
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 2,
+  "n_got": 2,
+  "violations": [],
+  "missed": [],
+  "latency_s": 11.73
+ },
+ {
+  "query": "beige shirts",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 26,
+  "n_got": 26,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.83
+ },
+ {
+  "query": "trousers waist 30",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "waist": 30
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "waist": 30
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 20,
+  "n_got": 20,
+  "violations": [],
+  "missed": [],
+  "latency_s": 11.77
+ },
+ {
+  "query": "cotton shirt casual XL size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "material": "cotton",
+   "occasion": "casual",
+   "size": "XL"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "size": "XL",
+   "material": "cotton",
+   "occasion": "casual"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 7,
+  "n_got": 7,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.28
+ },
+ {
+  "query": "olive trousers under 2200 casual",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Olive",
+   "occasion": "casual",
+   "max_price": 2200
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Olive",
+   "max_price": 2200,
+   "occasion": "casual"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 7,
+  "n_got": 7,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.69
+ },
+ {
+  "query": "half sleeve shirt smart casual max 1200",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "sleeve": "half",
+   "occasion": "smart casual",
+   "max_price": 1200
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 1200,
+   "sleeve": "half",
+   "occasion": "smart casual"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 4,
+  "n_got": 4,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.47
+ },
+ {
+  "query": "puff sleeve dress max 1300 for a wedding",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "sleeve": "puff",
+   "occasion": "wedding",
+   "max_price": 1300
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "max_price": 1300,
+   "sleeve": "puff",
+   "occasion": "wedding"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 3,
+  "n_got": 3,
+  "violations": [],
+  "missed": [],
+  "latency_s": 10.98
+ },
+ {
+  "query": "navy dresses S size",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Navy",
+   "size": "S"
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Navy",
+   "size": "S"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 1,
+  "n_got": 1,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.87
+ },
+ {
+  "query": "off white cotton kurta within 300",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Off White",
+   "material": "cotton",
+   "max_price": 300
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Off White",
+   "max_price": 300,
+   "material": "cotton"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.55
+ },
+ {
+  "query": "lowest price olive poplin shirts within 1500 XL size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Olive",
+   "material": "poplin",
+   "size": "XL",
+   "max_price": 1500,
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Olive",
+   "size": "XL",
+   "max_price": 1500,
+   "material": "poplin",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.84
+ },
+ {
+  "query": "rust chiffon dresses no sequins within 2500",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "material": "chiffon",
+   "max_price": 2500,
+   "exclude": {
+    "embellishment": "sequin"
+   }
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "max_price": 2500,
+   "material": "chiffon",
+   "exclude": {
+    "embellishment": "sequin"
+   }
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.94
+ },
+ {
+  "query": "dress XS size",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "size": "XS"
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "size": "XS"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 20,
+  "n_got": 20,
+  "violations": [],
+  "missed": [],
+  "latency_s": 6.96
+ },
+ {
+  "query": "cotton kurtas in S for office",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "material": "cotton",
+   "occasion": "office",
+   "size": "S"
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "size": "S",
+   "material": "cotton",
+   "occasion": "office"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 10,
+  "n_got": 10,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.49
+ },
+ {
+  "query": "lowest price shirts less than 1500 rs",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 1500,
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 1500,
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 75,
+  "n_got": 75,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.77
+ },
+ {
+  "query": "kurtas S size festive",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "occasion": "festive",
+   "size": "S"
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "size": "S",
+   "occasion": "festive"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 9,
+  "n_got": 9,
+  "violations": [],
+  "missed": [],
+  "latency_s": 10.81
+ },
+ {
+  "query": "rust dress size XS under 2700",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "size": "XS",
+   "max_price": 2700
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "size": "XS",
+   "max_price": 2700
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 1,
+  "n_got": 1,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.84
+ },
+ {
+  "query": "shirt XL size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "size": "XL"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "size": "XL"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 28,
+  "n_got": 28,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.67
+ },
+ {
+  "query": "beige shirt in M smart casual",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "occasion": "smart casual",
+   "size": "M"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "size": "M",
+   "occasion": "smart casual"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 1,
+  "n_got": 1,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.65
+ },
+ {
+  "query": "trousers 32 waist within 1800",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "waist": 32,
+   "max_price": 1800
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "waist": 32,
+   "max_price": 1800
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 9,
+  "n_got": 9,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.21
+ },
+ {
+  "query": "cotton kurta not embroidered",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "material": "cotton",
+   "exclude": {
+    "work": "embroidered"
+   }
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "material": "cotton",
+   "exclude": {
+    "work": "embroidered"
+   }
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 26,
+  "n_got": 26,
+  "violations": [],
+  "missed": [],
+  "latency_s": 13.96
+ },
+ {
+  "query": "teal kurta",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Teal"
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Teal"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 13,
+  "n_got": 13,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.5
+ },
+ {
+  "query": "blush dresses within 4200",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Blush",
+   "max_price": 4200
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Blush",
+   "max_price": 4200
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 11,
+  "n_got": 11,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.64
+ },
+ {
+  "query": "black poplin shirts max 900",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Black",
+   "material": "poplin",
+   "max_price": 900
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Black",
+   "max_price": 900,
+   "material": "poplin"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 1,
+  "n_got": 1,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.06
+ },
+ {
+  "query": "beige shirt in XL",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "size": "XL"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "size": "XL"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 6,
+  "n_got": 6,
+  "violations": [],
+  "missed": [],
+  "latency_s": 8.5
+ },
+ {
+  "query": "ivory dress",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Ivory"
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Ivory"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 16,
+  "n_got": 16,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.23
+ },
+ {
+  "query": "black polyester pants",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Black",
+   "material": "polyester"
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "color": "Black",
+   "material": "polyester"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 5,
+  "n_got": 5,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.71
+ },
+ {
+  "query": "mustard chanderi kurtas",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Mustard",
+   "material": "chanderi"
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Mustard",
+   "material": "chanderi"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 5,
+  "n_got": 5,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.25
+ },
+ {
+  "query": "rust puff sleeve dresses for a wedding S size",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "sleeve": "puff",
+   "occasion": "wedding",
+   "size": "S"
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Rust",
+   "size": "S",
+   "sleeve": "puff",
+   "occasion": "wedding"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 1,
+  "n_got": 1,
+  "violations": [],
+  "missed": [],
+  "latency_s": 9.89
+ },
+ {
+  "query": "pants smart casual",
+  "error": "LLM provider unreachable: [Errno 54] Connection reset by peer"
+ },
+ {
+  "query": "cheapest shirt within 1500",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 1500,
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 1500,
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 75,
+  "n_got": 75,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.93
+ },
+ {
+  "query": "beige shirts size L under 1000",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "size": "L",
+   "max_price": 1000
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "size": "L",
+   "max_price": 1000
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 2,
+  "n_got": 2,
+  "violations": [],
+  "missed": [],
+  "latency_s": 5.09
+ },
+ {
+  "query": "polyester trousers",
+  "expected": {
+   "route": "product",
+   "category": "trousers",
+   "material": "polyester"
+  },
+  "got": {
+   "route": "product",
+   "category": "trousers",
+   "material": "polyester"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 25,
+  "n_got": 25,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.59
+ },
+ {
+  "query": "maroon half sleeve shirt",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Maroon",
+   "sleeve": "half"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Maroon",
+   "sleeve": "half"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 11,
+  "n_got": 11,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.53
+ },
+ {
+  "query": "maroon shirts size XXL under 1900",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Maroon",
+   "size": "XXL",
+   "max_price": 1900
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Maroon",
+   "size": "XXL",
+   "max_price": 1900
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 3,
+  "n_got": 3,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.62
+ },
+ {
+  "query": "shirts in S",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "size": "S"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "size": "S"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 29,
+  "n_got": 29,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.55
+ },
+ {
+  "query": "shirt below \u20b92200",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 2200
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "max_price": 2200
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 127,
+  "n_got": 127,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.47
+ },
+ {
+  "query": "kurta",
+  "expected": {
+   "route": "product",
+   "category": "kurta"
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 97,
+  "n_got": 97,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.22
+ },
+ {
+  "query": "lowest price off white rayon kurta below \u20b9900 XL size",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Off White",
+   "material": "rayon",
+   "size": "XL",
+   "max_price": 900,
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "color": "Off White",
+   "size": "XL",
+   "max_price": 900,
+   "material": "rayon",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 1,
+  "n_got": 1,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.79
+ },
+ {
+  "query": "lowest price ivory sleeveless dresses size XS",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Ivory",
+   "sleeve": "sleeveless",
+   "size": "XS",
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Ivory",
+   "size": "XS",
+   "sleeve": "sleeveless",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 1,
+  "n_got": 1,
+  "violations": [],
+  "missed": [],
+  "latency_s": 5.3
+ },
+ {
+  "query": "beige cotton shirts",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "material": "cotton"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Beige",
+   "material": "cotton"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 14,
+  "n_got": 14,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.01
+ },
+ {
+  "query": "chiffon dresses less than 2900 rs",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "material": "chiffon",
+   "max_price": 2900
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "max_price": 2900,
+   "material": "chiffon"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 5,
+  "n_got": 5,
+  "violations": [],
+  "missed": [],
+  "latency_s": 5.41
+ },
+ {
+  "query": "emerald dresses max 4000",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "color": "Emerald",
+   "max_price": 4000
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "color": "Emerald",
+   "max_price": 4000
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 11,
+  "n_got": 11,
+  "violations": [],
+  "missed": [],
+  "latency_s": 5.83
+ },
+ {
+  "query": "full sleeve dresses in S max 1500",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "sleeve": "full",
+   "size": "S",
+   "max_price": 1500
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "size": "S",
+   "max_price": 1500,
+   "sleeve": "full"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 6.99
+ },
+ {
+  "query": "white shirt S size",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "White",
+   "size": "S"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "White",
+   "size": "S"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 8,
+  "n_got": 8,
+  "violations": [],
+  "missed": [],
+  "latency_s": 7.37
+ },
+ {
+  "query": "sky blue shirts in M",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Sky Blue",
+   "size": "M"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Sky Blue",
+   "size": "M"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 3,
+  "n_got": 3,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.92
+ },
+ {
+  "query": "cheapest satin dresses max 1100",
+  "expected": {
+   "route": "product",
+   "category": "dress",
+   "material": "satin",
+   "max_price": 1100,
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "dress",
+   "max_price": 1100,
+   "material": "satin",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 0,
+  "n_got": 0,
+  "violations": [],
+  "missed": [],
+  "latency_s": 4.18
+ },
+ {
+  "query": "cheapest black poplin shirts in XXL",
+  "expected": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Black",
+   "material": "poplin",
+   "size": "XXL",
+   "sort": "price_asc"
+  },
+  "got": {
+   "route": "product",
+   "category": "shirt",
+   "color": "Black",
+   "size": "XXL",
+   "material": "poplin",
+   "sort": "price_asc"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 1,
+  "n_got": 1,
+  "violations": [],
+  "missed": [],
+  "latency_s": 5.51
+ },
+ {
+  "query": "cotton kurta XXL size less than 1400 rs",
+  "expected": {
+   "route": "product",
+   "category": "kurta",
+   "material": "cotton",
+   "size": "XXL",
+   "max_price": 1400
+  },
+  "got": {
+   "route": "product",
+   "category": "kurta",
+   "size": "XXL",
+   "max_price": 1400,
+   "material": "cotton"
+  },
+  "parse_ok": true,
+  "skus_ok": true,
+  "n_expected": 4,
+  "n_got": 4,
+  "violations": [],
+  "missed": [],
+  "latency_s": 3.43
+ }
+]
